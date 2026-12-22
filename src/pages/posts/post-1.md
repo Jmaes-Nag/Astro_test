@@ -1,16 +1,12 @@
 ---
 title: 'My First Blog Post'
-pubdate: 2026-08-24
+pubDate: 2026-08-24
 description: 'This is the first post of my new Astro blog.'
 image:
     url: 'https://docs.astro.build/assets/rose.webp'
     alt: 'The Astro logo on a dark background with a pink glow.'
 tags: ["astro", "blogging", "learning in public"]
 ---
-# My First Blog Post
-
-Published on 2026-08-24
-
 Welcome to my _new blog_ about learning Atro!
 
 ## What I've accomplished

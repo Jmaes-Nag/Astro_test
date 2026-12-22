@@ -1,0 +1,23 @@
+---
+import '../styles/main.scss';
+import Navigation from '../components/Navigation.astro';
+
+const { pageTitle } = Astro.props;
+---
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8" />
+        <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+        <link rel="icon" href="/favicon.ico" />
+        <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+        <meta name="viewport" content="width=device-width" />
+        <meta name="generator" content={Astro.generator} />
+        <title>{pageTitle}</title>
+    </head>
+    <body>
+        <Navigation />
+        <h1>{pageTitle}</h1>
+        <slot />
+    </body>
+</html>
