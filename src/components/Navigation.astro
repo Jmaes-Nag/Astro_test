@@ -1,8 +1,48 @@
 ---
+const links = [
+  { href: '/', label: 'Home' },
+  { href: '/about/', label: 'About' },
+  { href: '/blog/', label: 'Blog' },
+];
+
+// Make "/about" and "/about/" compare as equal
+const path = Astro.url.pathname.replace(/\/?$/, '/');
 ---
-astro
 <nav>
-    <a href="/">Home</a>
-    <a href="/about/">About</a>
-    <a href="/blog/">Blog</a>
+    {links.map(({ href, label }) => (
+    <a
+      href={href}
+      class:list={{ current: path === href }}
+      aria-current={path === href ? 'page' : undefined}
+    >
+      {label}
+    </a>
+  ))}
 </nav>
+
+<style>
+  nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    padding: 0.5rem;
+    background-color: var(--primary);
+    border-radius: 5px;
+  }
+
+  a {
+    padding: 0.5rem 1rem;
+    border-radius: 5px;
+    color: var(--base);
+    text-decoration: none;
+  }
+
+  a:hover {
+    text-decoration: underline;
+  }
+
+  .current {
+    background-color: var(--base);
+    color: var(--primary);
+  }
+</style>

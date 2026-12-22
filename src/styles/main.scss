@@ -23,20 +23,3 @@ h1 {
 	font: "Lucida Console";
 	color: var(--primary-text);
 }
-
-nav {
-    color: #FFFFFF;				/* Nav bar is white on very dark gray */
-    background-color: var(--accent);
-	border: 2px solid var(--primary);
-    padding: 0.75rem;			  /* Give the nav bar some internal padding */
-}
-
-nav a {
-    color: var(--base);		/* Links in the nav bar are light blue instead of white */
-    text-decoration: none;		  /* Don't underline links in the nav bar */
-}
-
-
-.current {
-  color: white;
-}
